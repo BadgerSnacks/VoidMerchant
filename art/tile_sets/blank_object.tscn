@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://dmjplc274lwna"]
+
+[ext_resource type="Script" uid="uid://dovjasopliwpt" path="res://blank_object.gd" id="1_0t6fn"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_i2djh"]
+size = Vector2(32, 32)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xgcc2"]
+size = Vector2(32, 32)
+
+[node name="blank_object" type="StaticBody2D" unique_id=699239479]
+y_sort_enabled = true
+script = ExtResource("1_0t6fn")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=520470646]
+texture = SubResource("PlaceholderTexture2D_i2djh")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1855379357]
+y_sort_enabled = true
+shape = SubResource("RectangleShape2D_xgcc2")
