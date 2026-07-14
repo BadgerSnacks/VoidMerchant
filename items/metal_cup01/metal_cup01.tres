@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="Item" format=3 uid="uid://dy2v1ipm2ldn6"]
+
+[ext_resource type="Script" uid="uid://gqbtsp5hebea" path="res://scripts/item.gd" id="1_jdr1q"]
+
+[resource]
+script = ExtResource("1_jdr1q")
+item_name = "Iron Cup"
+metadata/_custom_type_script = "uid://gqbtsp5hebea"

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Item" format=3 uid="uid://ci0lftxaw2wom"]
+
+[ext_resource type="Script" uid="uid://gqbtsp5hebea" path="res://scripts/item.gd" id="1_ill3m"]
+[ext_resource type="Texture2D" uid="uid://dmv5rvei3uinx" path="res://items/gem01/gem01.png" id="1_pr3ic"]
+
+[resource]
+script = ExtResource("1_ill3m")
+item_name = "Malachite"
+icon = ExtResource("1_pr3ic")
+value = 25
+metadata/_custom_type_script = "uid://gqbtsp5hebea"

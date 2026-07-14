@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://m1gmkjjarfad"]
+
+[ext_resource type="Script" uid="uid://ctgqwx54ofx1q" path="res://scripts/shelf_01.gd" id="1_8sl7c"]
+[ext_resource type="Texture2D" uid="uid://cbe1lj1rtk5x5" path="res://world_objects/shelf01/shelf01.png" id="2_s4aw1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_n8h2s"]
+size = Vector2(30, 10.5)
+
+[node name="Shelf01" type="StaticBody2D" unique_id=1649530846]
+y_sort_enabled = true
+script = ExtResource("1_8sl7c")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1672301916]
+y_sort_enabled = true
+texture = ExtResource("2_s4aw1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1859136749]
+position = Vector2(0, 5.75)
+shape = SubResource("RectangleShape2D_n8h2s")

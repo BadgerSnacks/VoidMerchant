@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://d0i43y0udh2bb"]
+
+[ext_resource type="Script" uid="uid://bgkx7yddielha" path="res://scripts/inventory_ui.gd" id="1_qedko"]
+
+[node name="InventoryUI" type="Control" unique_id=879976750]
+layout_mode = 3
+anchor_right = 0.71900004
+anchor_bottom = 0.88900006
+offset_right = -0.16003418
+offset_bottom = -0.040008545
+mouse_filter = 2
+script = ExtResource("1_qedko")
+
+[node name="Panel" type="Panel" parent="." unique_id=763273364]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="GridContainer" type="GridContainer" parent="Panel" unique_id=1960918409]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -16.0
+offset_top = -42.0
+offset_right = 16.0
+offset_bottom = -10.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+columns = 10

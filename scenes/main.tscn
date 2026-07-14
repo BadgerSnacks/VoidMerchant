@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://cl1srh8jrdfls"]
+
+[ext_resource type="Script" uid="uid://hsq0w35dyjn3" path="res://scripts/main.gd" id="1_ig7tw"]
+[ext_resource type="Script" uid="uid://d2d3fq71cy6ae" path="res://scripts/input_manager.gd" id="2_0wfyh"]
+[ext_resource type="PackedScene" uid="uid://d0i43y0udh2bb" path="res://scenes/inventory/inventory_ui.tscn" id="3_sugp2"]
+[ext_resource type="PackedScene" uid="uid://bvek4oq07g3oo" path="res://scenes/exchange_inventory_ui.tscn" id="4_jyhfs"]
+
+[node name="Main" type="Node2D" unique_id=1441345678]
+y_sort_enabled = true
+script = ExtResource("1_ig7tw")
+
+[node name="InputManager" type="Node" parent="." unique_id=228987210]
+script = ExtResource("2_0wfyh")
+
+[node name="UIElements" type="CanvasLayer" parent="." unique_id=675263269]
+
+[node name="InventoryUI" parent="UIElements" unique_id=879976750 instance=ExtResource("3_sugp2")]
+anchor_left = 0.18900001
+anchor_top = 0.089
+anchor_right = 0.814
+anchor_bottom = 0.64400005
+offset_left = 0.039993286
+offset_top = -0.040000916
+offset_right = 0.039978027
+offset_bottom = 0.15997314
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+
+[node name="ExchangeInventoryUI" parent="UIElements" unique_id=1501757150 instance=ExtResource("4_jyhfs")]
+anchors_preset = 8

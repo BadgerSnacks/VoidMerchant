@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://boer2apwihupq"]
+
+[ext_resource type="Script" uid="uid://cl4d4wra0n1tm" path="res://scripts/inventory_slot_ui.gd" id="1_5fayp"]
+
+[node name="InventorySlotUI" type="PanelContainer" unique_id=1580154945]
+custom_minimum_size = Vector2(32, 32)
+anchors_preset = -1
+anchor_right = 0.062000003
+anchor_bottom = 0.11100001
+offset_right = 0.3199997
+offset_bottom = 0.0399971
+script = ExtResource("1_5fayp")
+
+[node name="Texture" type="TextureRect" parent="." unique_id=1121497983]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+expand_mode = 2
+
+[node name="Label" type="Label" parent="." unique_id=1390745659]
+layout_mode = 2
+size_flags_vertical = 8
+theme_override_font_sizes/font_size = 12

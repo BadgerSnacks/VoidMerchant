@@ -1,0 +1,7 @@
+[gd_resource type="Theme" format=3 uid="uid://cesnxxdu3hqtu"]
+
+[ext_resource type="FontFile" uid="uid://fgkrumrm0maq" path="res://fonts/m5x7.ttf" id="1_touxu"]
+
+[resource]
+default_font = ExtResource("1_touxu")
+default_font_size = 12

@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://bvek4oq07g3oo"]
+
+[ext_resource type="Script" uid="uid://bdj2w6x10phru" path="res://scripts/exchange_inventory_ui.gd" id="1_03wgi"]
+
+[node name="ExchangeInventoryUI" type="Control" unique_id=1501757150]
+layout_mode = 3
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_03wgi")
+
+[node name="PlayerInventory" type="Panel" parent="." unique_id=1342627746]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -6.3750005
+anchor_top = -3.5000002
+anchor_right = -0.625
+anchor_bottom = 4.5
+offset_left = 1.5258789e-05
+offset_top = 1.5258789e-05
+
+[node name="GridContainer" type="GridContainer" parent="PlayerInventory" unique_id=1882582658]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_top = 20.0
+offset_right = 20.0
+offset_bottom = 60.0
+grow_horizontal = 2
+columns = 5
+
+[node name="ContainerInventory" type="Panel" parent="." unique_id=784355973]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 1.6250001
+anchor_top = -3.5000002
+anchor_right = 7.3750005
+anchor_bottom = 4.5
+offset_top = 1.5258789e-05
+offset_right = -3.0517578e-05
+
+[node name="GridContainer" type="GridContainer" parent="ContainerInventory" unique_id=1507669549]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_top = 20.0
+offset_right = 20.0
+offset_bottom = 60.0
+grow_horizontal = 2
+columns = 5
